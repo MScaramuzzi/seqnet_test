@@ -1,0 +1,1 @@
+python train.py --cfg ./exp_prw/config.yaml --eval --ckpt ./exp_prw/epoch_17.pth
